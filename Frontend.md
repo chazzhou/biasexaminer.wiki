@@ -6,11 +6,7 @@ The user must be able to write the statement before dragging and dropping specia
 
 For example, available word blocks are "Hello", "Hi", "Sup", "What's up", "Howdy", "Ha". 
 
-A user can write a sentence "dude. How are things going?"
+A user can write a sentence "dude. How are things going?" Then the user may then drag blocks into the sentence, such as "[Hello] dude. How are things going?".
 
-The user may then drag blocks into the sentence, such as "[Hello] dude. How are things going?".
-
-A submit button should be present. When the user clicks submit, prints out the sentence in a string using Console.log(). 
-
-Words from word blocks should be marked with [] around them in the sentence. 
+A submit button should be present. When the user clicks submit, prints out the sentence in a string using Console.log(). Words from word blocks should be marked with [] around them in the sentence. 
 
