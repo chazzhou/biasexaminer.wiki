@@ -1,5 +1,6 @@
 Drag and drop sentence builder 
 
+Possible example: beware that our users need to write their own sentence, not filling in provided sentences like this. 
 ![](https://moodle3.grok.lsu.edu/image/52557.png)
 
 **The user must be able to write the statement** before dragging and dropping special blocks into it and clicking submit. 
