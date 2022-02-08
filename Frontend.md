@@ -10,3 +10,4 @@ A user can write a sentence "dude. How are things going?" Then the user may then
 
 A submit button should be present. When the user clicks submit, prints out the sentence in a string using Console.log(). Words from word blocks should be marked with [] around them in the sentence. 
 
+For this stage, hardcode available word blocks in the source code. 
