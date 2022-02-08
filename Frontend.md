@@ -2,7 +2,7 @@ Drag and drop sentence builder
 
 ![](https://moodle3.grok.lsu.edu/image/52557.png)
 
-The user must be able to write the statement before dragging and dropping special blocks into it and clicking submit. 
+**The user must be able to write the statement** before dragging and dropping special blocks into it and clicking submit. 
 
 For example, available word blocks are "Hello", "Hi", "Sup", "What's up", "Howdy", "Ha". 
 
